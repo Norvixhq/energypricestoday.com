@@ -1,27 +1,30 @@
 {
   "version": 2,
-  "generated_at": "2026-11-27T14:17:18.508606+00:00",
-  "previous_generated_at": "2026-11-27T04:31:25.875148+00:00",
-  "resolver_run_count": 220,
+  "generated_at": "2026-11-28T13:42:28.515983+00:00",
+  "previous_generated_at": "2026-11-27T14:17:18.508606+00:00",
+  "resolver_run_count": 221,
   "events": {
     "hormuz_status": {
       "key": "hormuz_status",
       "display_name": "Strait of Hormuz Status",
       "category": "chokepoint",
       "status": "CONTESTED",
-      "status_detail": "Oil Prices Rally as Hormuz Mine Strikes and Saudi Attack Hit Markets",
+      "status_detail": "Oil prices rebound weekly as Hormuz attacks revive supply concerns; dollar gains",
       "status_tag": "Tankers at risk",
       "risk_level": "ELEVATED",
-      "confidence": 0.96,
-      "last_confirmed": "2026-11-27T11:39:59+00:00",
-      "source_count": 3,
-      "summary_short": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz",
-      "summary_long": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz. Oil Prices Rally as Hormuz Mine Strikes and Saudi Attack Hit Markets",
+      "confidence": 0.953,
+      "last_confirmed": "2026-11-28T11:55:33+00:00",
+      "source_count": 5,
+      "summary_short": "Two oil tankers explode east of Strait of Hormuz",
+      "summary_long": "Two oil tankers explode east of Strait of Hormuz. Oil prices rebound weekly as Hormuz attacks revive supply concerns; dollar gains",
       "evidence_cluster_ids": [
-        "c_e9c843c9141f74",
-        "c_55a1d948ebe890"
+        "c_d7635cb5d1818e",
+        "c_13a204889b8278",
+        "c_70bc2504049eea",
+        "c_6e119e987b2798",
+        "c_0c255259be174e"
       ],
-      "evidence_count": 2,
+      "evidence_count": 5,
       "affected_pages": [
         "index.html",
         "oil-prices.html",
@@ -38,8 +41,8 @@
       "freshness": "fresh",
       "stale_after_hours": 24,
       "rationale": [
-        "cluster c_55a1d948eb → CONTESTED (kw='attack', weight=0.21)",
-        "winning=CONTESTED (0.21/0.21), conf=0.96"
+        "cluster c_0c255259be → CONTESTED (kw='attack', weight=0.42)",
+        "winning=CONTESTED (0.42/0.42), conf=0.953"
       ]
     },
     "us_iran_ceasefire": {
@@ -51,18 +54,17 @@
       "status_tag": "In effect",
       "risk_level": "ELEVATED",
       "confidence": 0.5,
-      "last_confirmed": "2026-11-27T11:39:59+00:00",
-      "source_count": 16,
-      "summary_short": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz",
-      "summary_long": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz. Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran",
+      "last_confirmed": "2026-11-28T02:24:49+00:00",
+      "source_count": 4,
+      "summary_short": "Iran Update, November 27, 2026",
+      "summary_long": "Iran Update, November 27, 2026. U.S. Strikes Vessel Attempting Blockade Run Near Iran",
       "evidence_cluster_ids": [
-        "c_e9c843c9141f74",
-        "c_b7ea1974e89936",
-        "c_37cbab2c5ae502",
-        "c_83a5f4fee41529",
-        "c_c18e4982da5c13"
+        "c_c72882e04bd6c4",
+        "c_426a65c9341951",
+        "c_31d530bd0e3a4d",
+        "c_609b6a283a716e"
       ],
-      "evidence_count": 15,
+      "evidence_count": 4,
       "affected_pages": [
         "index.html",
         "category/geopolitics.html",
@@ -92,18 +94,18 @@
       "status_tag": "No change",
       "risk_level": "LOW",
       "confidence": 0.5,
-      "last_confirmed": "2026-11-27T12:50:00+00:00",
+      "last_confirmed": "2026-11-27T20:31:00+00:00",
       "source_count": 6,
-      "summary_short": "Oil Prices Mixed Ahead of OPEC+ Meeting as Middle East Supply Risks Persist",
-      "summary_long": "Oil Prices Mixed Ahead of OPEC+ Meeting as Middle East Supply Risks Persist. OPEC+ set to keep oil production targets steady, sources say",
+      "summary_short": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
+      "summary_long": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting. Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting",
       "evidence_cluster_ids": [
-        "c_dde7c2c7b6213a",
-        "c_8539e58a5f23f2",
-        "c_3cda68524d86c0",
-        "c_3ac4d32395b3b2",
-        "c_3900cf886e49ee"
+        "c_779303ad4095d1",
+        "c_ca0a8a7752b569",
+        "c_ad789b0c3f3ac4",
+        "c_05932e6bc02e1d",
+        "c_3c2f708aeb4b8c"
       ],
-      "evidence_count": 5,
+      "evidence_count": 6,
       "affected_pages": [
         "oil-prices.html",
         "markets.html"
@@ -153,14 +155,14 @@
       "key": "top_story",
       "display_name": "Current Top Story",
       "category": "news_event",
-      "cluster_id": "c_92caa84c7618b7",
-      "lead_title": "U.S. Crude Oil Stockpiles Rise for Third Straight Week",
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmNaUEswZFFHWkVEYVY0NUZVU0xoTVdwcEU3cDd1Z1RWRnN0RnRIeExlbEtrNXNUSHhoQ1ZjU0VEWVZ4Um5FSjMtcmNuXzM1ZTRodnJ6Ti1tUFA1U2VRbEJ3UEZ0VHNkVmJoM1psMnF1ZGZScndxa0l6bElITFpoM1k5MV9FSHpCclB1TmtOZ3BPeWt4V3R1SXBkRmFMYU0xbmxHeA?oc=5",
-      "lead_source": "WSJ",
-      "topic": "oil",
-      "score": 94.28,
+      "cluster_id": "c_728aa318087cd6",
+      "lead_title": "Oil Stockpiling to Influence Market in 2027, Energy Aspects Says",
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZnZNWXh1cDVpakh4RUVkNDh0UTRpTVFKTjJReHdXbmstVnpiVllRY3kyc1NZQzA3ZmE1YzllekxUel9RdGR0SnUyRUZnYldJWnI1VER1a1lDeUtrM2FjY0I1UTM3Mnk0bDNBamdwdWxtYWpna0U1eU9BTEl2TGFVdGVkNGtlZWF2WjBkQzlMUEZGMlJHVHROMnE5VV9ZcWZyZVJ4RldsNnc4bENqRUFXV2RPc0s?oc=5",
+      "lead_source": "Bloomberg.com",
+      "topic": "energy",
+      "score": 96.48,
       "novelty": "new",
-      "source_count": 8,
+      "source_count": 7,
       "confidence": 0.95,
       "dependent_modules": [
         "homepage.breaking-banner.primary"
@@ -172,7 +174,7 @@
   },
   "changes_since_last_run": [],
   "resolution_log": [
-    "hormuz_status: resolved=CONTESTED, confidence=0.96, fresh=fresh",
+    "hormuz_status: resolved=CONTESTED, confidence=0.953, fresh=fresh",
     "us_iran_ceasefire: resolved=HOLDING, confidence=0.5, fresh=fresh",
     "opec_plus_policy: resolved=HOLDING, confidence=0.5, fresh=fresh"
   ]

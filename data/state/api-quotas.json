@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "apis": {
     "oilpriceapi": {
       "calls_today": 1,
@@ -10,7 +10,7 @@
       "endpoints": {
         "prices/all": 1
       },
-      "last_call": "2026-11-28T13:40:16.309735+00:00"
+      "last_call": "2026-11-29T11:01:41.211341+00:00"
     },
     "aaa": {
       "calls_today": 1,
@@ -21,7 +21,7 @@
       "endpoints": {
         "gasprices": 1
       },
-      "last_call": "2026-11-28T13:40:16.474699+00:00"
+      "last_call": "2026-11-29T11:01:41.324530+00:00"
     },
     "eia": {
       "calls_today": 4,
@@ -35,7 +35,7 @@
         "gasoline/premium": 1,
         "gasoline/diesel": 1
       },
-      "last_call": "2026-11-28T13:40:33.653421+00:00"
+      "last_call": "2026-11-29T11:02:18.727169+00:00"
     },
     "google_news": {
       "calls_today": 10,
@@ -44,16 +44,16 @@
       "limit_per_day": 5000,
       "pct_of_limit": 0.2,
       "endpoints": {},
-      "last_call": "2026-11-28T13:42:17.718812+00:00"
+      "last_call": "2026-11-29T11:04:15.538099+00:00"
     },
     "gdelt": {
       "calls_today": 10,
-      "succeeded": 3,
-      "failed": 7,
+      "succeeded": 0,
+      "failed": 10,
       "limit_per_day": 500,
       "pct_of_limit": 2.0,
       "endpoints": {},
-      "last_call": "2026-11-28T13:42:28.391094+00:00"
+      "last_call": "2026-11-29T11:04:28.840945+00:00"
     }
   }
 }
