@@ -1,28 +1,30 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T11:04:28.974932+00:00",
-  "previous_generated_at": "2026-11-28T13:42:28.515983+00:00",
-  "resolver_run_count": 222,
+  "generated_at": "2026-11-30T23:47:01.947824+00:00",
+  "previous_generated_at": "2026-11-29T11:04:28.974932+00:00",
+  "resolver_run_count": 223,
   "events": {
     "hormuz_status": {
       "key": "hormuz_status",
       "display_name": "Strait of Hormuz Status",
       "category": "chokepoint",
       "status": "CONTESTED",
-      "status_detail": "WTI crude oil rose above $85 following the attack on the Ras Tanura refinery and the mines in the Strait of Hormuz",
+      "status_detail": "Middle East oil exports recover to pre-Iran war levels despite Hormuz attacks",
       "status_tag": "Tankers at risk",
       "risk_level": "ELEVATED",
-      "confidence": 0.959,
-      "last_confirmed": "2026-11-29T10:45:52+00:00",
-      "source_count": 7,
-      "summary_short": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz",
-      "summary_long": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz. WTI crude oil rose above $85 following the attack on the Ras Tanura refinery and the mines in the St",
+      "confidence": 0.951,
+      "last_confirmed": "2026-11-30T13:52:00+00:00",
+      "source_count": 8,
+      "summary_short": "Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns",
+      "summary_long": "Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns. Hormuz oil flows remain near half pre-war levels nine months into Iran war",
       "evidence_cluster_ids": [
-        "c_8a20dae4e64ef7",
-        "c_4876f7140dfc2a",
-        "c_320581914bcf30"
+        "c_e955c4596cd046",
+        "c_b5726b390a9582",
+        "c_b455b6d1b617c3",
+        "c_4a8d2ffdb279a5",
+        "c_f6435adcf92924"
       ],
-      "evidence_count": 3,
+      "evidence_count": 7,
       "affected_pages": [
         "index.html",
         "oil-prices.html",
@@ -39,8 +41,12 @@
       "freshness": "fresh",
       "stale_after_hours": 24,
       "rationale": [
-        "cluster c_320581914b → CONTESTED (kw='attack', weight=0.11)",
-        "winning=CONTESTED (0.11/0.11), conf=0.959"
+        "cluster c_b455b6d1b6 → CONTESTED (kw='attack', weight=0.09)",
+        "cluster c_4a8d2ffdb2 → CONTESTED (kw='attack', weight=0.11)",
+        "cluster c_f6435adcf9 → CONTESTED (kw='attack', weight=0.11)",
+        "cluster c_8ad6b04730 → CONTESTED (kw='attack', weight=0.10)",
+        "cluster c_1053e4f1fc → CONTESTED (kw='attack', weight=0.10)",
+        "winning=CONTESTED (0.49/0.49), conf=0.951"
       ]
     },
     "us_iran_ceasefire": {
@@ -52,18 +58,18 @@
       "status_tag": "In effect",
       "risk_level": "ELEVATED",
       "confidence": 0.5,
-      "last_confirmed": "2026-11-29T10:45:52+00:00",
-      "source_count": 11,
-      "summary_short": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz",
-      "summary_long": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz. The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "last_confirmed": "2026-11-30T04:53:00+00:00",
+      "source_count": 10,
+      "summary_short": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
+      "summary_long": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty. Hormuz oil flows remain near half pre-war levels nine months into Iran war",
       "evidence_cluster_ids": [
-        "c_8a20dae4e64ef7",
-        "c_736b7f88745409",
-        "c_f1afa4b4d9d0fc",
-        "c_9145706ac0e7ca",
-        "c_4876f7140dfc2a"
+        "c_6183264bbd77f2",
+        "c_b5726b390a9582",
+        "c_a0256bedb54d17",
+        "c_56e72a61bed53e",
+        "c_b455b6d1b617c3"
       ],
-      "evidence_count": 8,
+      "evidence_count": 9,
       "affected_pages": [
         "index.html",
         "category/geopolitics.html",
@@ -93,14 +99,18 @@
       "status_tag": "No change",
       "risk_level": "LOW",
       "confidence": 0.5,
-      "last_confirmed": "2026-11-29T08:28:33+00:00",
-      "source_count": 1,
-      "summary_short": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-      "summary_long": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "last_confirmed": "2026-11-30T19:07:16+00:00",
+      "source_count": 8,
+      "summary_short": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Moves Lower As OPEC+ Maintains Production Quotas",
+      "summary_long": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Moves Lower As OPEC+ Maintains Production Quotas. EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
       "evidence_cluster_ids": [
-        "c_75fe2a509a7fac"
+        "c_8e022d585565c3",
+        "c_2f7d74a7f6b76b",
+        "c_137b0888739b0d",
+        "c_7699b4aabc288c",
+        "c_1d092daf75ba5b"
       ],
-      "evidence_count": 1,
+      "evidence_count": 8,
       "affected_pages": [
         "oil-prices.html",
         "markets.html"
@@ -150,14 +160,14 @@
       "key": "top_story",
       "display_name": "Current Top Story",
       "category": "news_event",
-      "cluster_id": "c_92caa84c7618b7",
-      "lead_title": "U.S. Crude Oil Stockpiles Rise for Third Straight Week",
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmNaUEswZFFHWkVEYVY0NUZVU0xoTVdwcEU3cDd1Z1RWRnN0RnRIeExlbEtrNXNUSHhoQ1ZjU0VEWVZ4Um5FSjMtcmNuXzM1ZTRodnJ6Ti1tUFA1U2VRbEJ3UEZ0VHNkVmJoM1psMnF1ZGZScndxa0l6bElITFpoM1k5MV9FSHpCclB1TmtOZ3BPeWt4V3R1SXBkRmFMYU0xbmxHeA?oc=5",
-      "lead_source": "WSJ",
+      "cluster_id": "c_5458a50d82e153",
+      "lead_title": "January WTI Crude Oil Contract Closes Down $0.68, or 0.8%; Settles at $82.40 per Barrel; January Brent Oil Was Last Seen Down $0.02, or 0.02%, to $90.82.",
+      "lead_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZGF1S2laY3J0VmRNTEMtZXUwT214TDFFQklYMENPcnQzNkVJZXVtenUzN0xIdUN6X2hNemtQWGVnUHVPYUJIT2FUZlhGb2l4WXBtcWE2MmtVUWJjRngxTVVPZV91cE00X2FfcmFCVUR2d3dsZXdjQjcxQnRMNjI2ZVB4LTB0LVVGcDd4Z19JQ1BfcVpvUmp3T0VnVjVkOGpMZGFLVUFMVUc4cDYyTjI5cmFJcXVxU0tBaTdQQi1QcXlXMllOZEZGbjRaY2lfUjh0WGllVlVlZjRJdFg5c3lreg?oc=5",
+      "lead_source": "marketscreener.com",
       "topic": "oil",
-      "score": 88.9,
+      "score": 91.93,
       "novelty": "new",
-      "source_count": 6,
+      "source_count": 3,
       "confidence": 0.95,
       "dependent_modules": [
         "homepage.breaking-banner.primary"
@@ -169,7 +179,7 @@
   },
   "changes_since_last_run": [],
   "resolution_log": [
-    "hormuz_status: resolved=CONTESTED, confidence=0.959, fresh=fresh",
+    "hormuz_status: resolved=CONTESTED, confidence=0.951, fresh=fresh",
     "us_iran_ceasefire: resolved=HOLDING, confidence=0.5, fresh=fresh",
     "opec_plus_policy: resolved=HOLDING, confidence=0.5, fresh=fresh"
   ]
