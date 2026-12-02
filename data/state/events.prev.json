@@ -1,30 +1,28 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T23:47:01.947824+00:00",
-  "previous_generated_at": "2026-11-29T11:04:28.974932+00:00",
-  "resolver_run_count": 223,
+  "generated_at": "2026-12-01T12:23:47.357157+00:00",
+  "previous_generated_at": "2026-11-30T23:47:01.947824+00:00",
+  "resolver_run_count": 224,
   "events": {
     "hormuz_status": {
       "key": "hormuz_status",
       "display_name": "Strait of Hormuz Status",
       "category": "chokepoint",
       "status": "CONTESTED",
-      "status_detail": "Middle East oil exports recover to pre-Iran war levels despite Hormuz attacks",
+      "status_detail": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
       "status_tag": "Tankers at risk",
       "risk_level": "ELEVATED",
-      "confidence": 0.951,
-      "last_confirmed": "2026-11-30T13:52:00+00:00",
-      "source_count": 8,
-      "summary_short": "Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns",
-      "summary_long": "Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns. Hormuz oil flows remain near half pre-war levels nine months into Iran war",
+      "confidence": 0.833,
+      "last_confirmed": "2026-12-01T11:59:50+00:00",
+      "source_count": 5,
+      "summary_short": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+      "summary_long": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open. Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
       "evidence_cluster_ids": [
-        "c_e955c4596cd046",
-        "c_b5726b390a9582",
-        "c_b455b6d1b617c3",
-        "c_4a8d2ffdb279a5",
-        "c_f6435adcf92924"
+        "c_86d08606e2816d",
+        "c_21d3f3a5affd73",
+        "c_a3a0b9e8faab55"
       ],
-      "evidence_count": 7,
+      "evidence_count": 3,
       "affected_pages": [
         "index.html",
         "oil-prices.html",
@@ -41,12 +39,10 @@
       "freshness": "fresh",
       "stale_after_hours": 24,
       "rationale": [
-        "cluster c_b455b6d1b6 → CONTESTED (kw='attack', weight=0.09)",
-        "cluster c_4a8d2ffdb2 → CONTESTED (kw='attack', weight=0.11)",
-        "cluster c_f6435adcf9 → CONTESTED (kw='attack', weight=0.11)",
-        "cluster c_8ad6b04730 → CONTESTED (kw='attack', weight=0.10)",
-        "cluster c_1053e4f1fc → CONTESTED (kw='attack', weight=0.10)",
-        "winning=CONTESTED (0.49/0.49), conf=0.951"
+        "cluster c_86d08606e2 → CLOSED (kw='blockade', weight=0.81) [OPEN suppressed]",
+        "cluster c_21d3f3a5af → CONTESTED (kw='attack', weight=0.46)",
+        "cluster c_a3a0b9e8fa → CONTESTED (kw='attack', weight=0.51)",
+        "winning=CONTESTED (0.97/1.78), conf=0.833"
       ]
     },
     "us_iran_ceasefire": {
@@ -58,18 +54,18 @@
       "status_tag": "In effect",
       "risk_level": "ELEVATED",
       "confidence": 0.5,
-      "last_confirmed": "2026-11-30T04:53:00+00:00",
-      "source_count": 10,
-      "summary_short": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
-      "summary_long": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty. Hormuz oil flows remain near half pre-war levels nine months into Iran war",
+      "last_confirmed": "2026-12-01T11:59:50+00:00",
+      "source_count": 22,
+      "summary_short": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+      "summary_long": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open. Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
       "evidence_cluster_ids": [
-        "c_6183264bbd77f2",
-        "c_b5726b390a9582",
-        "c_a0256bedb54d17",
-        "c_56e72a61bed53e",
-        "c_b455b6d1b617c3"
+        "c_86d08606e2816d",
+        "c_25063851c076b1",
+        "c_276cb1a17324d1",
+        "c_a3a0b9e8faab55",
+        "c_c7a1eeed2f4923"
       ],
-      "evidence_count": 9,
+      "evidence_count": 20,
       "affected_pages": [
         "index.html",
         "category/geopolitics.html",
@@ -99,18 +95,14 @@
       "status_tag": "No change",
       "risk_level": "LOW",
       "confidence": 0.5,
-      "last_confirmed": "2026-11-30T19:07:16+00:00",
-      "source_count": 8,
-      "summary_short": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Moves Lower As OPEC+ Maintains Production Quotas",
-      "summary_long": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Moves Lower As OPEC+ Maintains Production Quotas. EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+      "last_confirmed": "2026-11-30T23:06:40+00:00",
+      "source_count": 1,
+      "summary_short": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+      "summary_long": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
       "evidence_cluster_ids": [
-        "c_8e022d585565c3",
-        "c_2f7d74a7f6b76b",
-        "c_137b0888739b0d",
-        "c_7699b4aabc288c",
-        "c_1d092daf75ba5b"
+        "c_2f7d74a7f6b76b"
       ],
-      "evidence_count": 8,
+      "evidence_count": 1,
       "affected_pages": [
         "oil-prices.html",
         "markets.html"
@@ -160,12 +152,12 @@
       "key": "top_story",
       "display_name": "Current Top Story",
       "category": "news_event",
-      "cluster_id": "c_5458a50d82e153",
-      "lead_title": "January WTI Crude Oil Contract Closes Down $0.68, or 0.8%; Settles at $82.40 per Barrel; January Brent Oil Was Last Seen Down $0.02, or 0.02%, to $90.82.",
-      "lead_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZGF1S2laY3J0VmRNTEMtZXUwT214TDFFQklYMENPcnQzNkVJZXVtenUzN0xIdUN6X2hNemtQWGVnUHVPYUJIT2FUZlhGb2l4WXBtcWE2MmtVUWJjRngxTVVPZV91cE00X2FfcmFCVUR2d3dsZXdjQjcxQnRMNjI2ZVB4LTB0LVVGcDd4Z19JQ1BfcVpvUmp3T0VnVjVkOGpMZGFLVUFMVUc4cDYyTjI5cmFJcXVxU0tBaTdQQi1QcXlXMllOZEZGbjRaY2lfUjh0WGllVlVlZjRJdFg5c3lreg?oc=5",
-      "lead_source": "marketscreener.com",
-      "topic": "oil",
-      "score": 91.93,
+      "cluster_id": "c_0a384ba41800bf",
+      "lead_title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "lead_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
+      "lead_source": "CNBC",
+      "topic": "energy",
+      "score": 85.28,
       "novelty": "new",
       "source_count": 3,
       "confidence": 0.95,
@@ -179,7 +171,7 @@
   },
   "changes_since_last_run": [],
   "resolution_log": [
-    "hormuz_status: resolved=CONTESTED, confidence=0.951, fresh=fresh",
+    "hormuz_status: resolved=CONTESTED, confidence=0.833, fresh=fresh",
     "us_iran_ceasefire: resolved=HOLDING, confidence=0.5, fresh=fresh",
     "opec_plus_policy: resolved=HOLDING, confidence=0.5, fresh=fresh"
   ]
